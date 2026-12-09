@@ -57,6 +57,8 @@ h3 { font-size: 1.5rem; line-height: 1.35; }
 .outline:hover { background: #344439; }
 .hero-figure { padding: .55rem; border: 1px solid #79816c; border-radius: 48% 48% .45rem .45rem / 36% 36% .45rem .45rem; overflow: hidden; }
 .hero-figure img { aspect-ratio: 1.18; height: auto; border-radius: 48% 48% .2rem .2rem / 36% 36% .2rem .2rem; }
+.hero-figure:has(.hero-slide--tea:not([hidden])) { border-radius: .45rem; }
+.hero-figure .hero-slide--tea img { object-fit: contain; border-radius: 0; }
 .hero-figure figcaption { color: #e6dfd0; text-align: right; padding: .35rem .45rem 0; font-size: .875rem; }
 .slideshow-controls { display: flex; justify-content: flex-end; gap: .5rem; padding: .4rem .45rem 0; }
 .slideshow-controls button {
