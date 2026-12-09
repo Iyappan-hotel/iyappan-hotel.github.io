@@ -88,7 +88,7 @@ dt { font-weight: 700; }
 dd { color: #535549; }
 
 .gallery-grid figure { border: 1px solid var(--line); }
-.gallery-grid img { aspect-ratio: 1; height: auto; }
+.gallery-grid img { aspect-ratio: 1; height: auto; object-fit: contain; background: var(--cream); }
 .gallery-grid figcaption { padding: .65rem .8rem; font-weight: 700; }
 .visit .button { margin-top: .5rem; }
 .contact { border: 1px solid #79816c; padding: clamp(1rem, 3vw, 2rem); }
