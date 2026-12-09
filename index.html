@@ -10,6 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Noto+Sans+Tamil:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script src="language.js" defer></script>
+<script src="slideshow.js" defer></script>
 <script src="visits.js" defer></script>
 </head>
 <body>
@@ -42,10 +43,27 @@
           <a class="button outline" href="#menu" data-ta="உணவுப் பட்டியல்">Explore menu</a>
         </div>
       </div>
-      <figure class="hero-figure">
-        <img src="food.jpg" width="1536" height="1024" alt="Dosa on a banana leaf beside bowls of chutney and sambar" data-ta-alt="வாழை இலையில் தோசை, அருகில் சட்னி மற்றும் சாம்பார்">
-        <figcaption data-ta="விளக்கப்படம்">Illustrative image</figcaption>
-      </figure>
+      <div class="hero-figure" aria-label="Food slideshow" data-ta-label="உணவுப் படத் தொகுப்பு" role="group">
+        <figure class="hero-slide">
+          <img src="idli.jpg" width="512" height="1024" alt="Steamed idlis with chutney" data-ta-alt="சட்னியுடன் இட்லி">
+          <figcaption data-ta="இட்லி · விளக்கப்படம்">Idli · Illustrative image</figcaption>
+        </figure>
+        <figure class="hero-slide" hidden>
+          <img src="poori.jpg" width="1536" height="1024" alt="Golden poori with potato gravy" data-ta-alt="உருளைக்கிழங்கு குழம்புடன் பூரி">
+          <figcaption data-ta="பூரி · விளக்கப்படம்">Poori · Illustrative image</figcaption>
+        </figure>
+        <figure class="hero-slide" hidden>
+          <img src="tea.jpg" width="500" height="500" alt="Two glasses of tea" data-ta-alt="இரண்டு கண்ணாடிக் கோப்பைகளில் தேநீர்">
+          <figcaption data-ta="தேநீர்">Tea</figcaption>
+        </figure>
+        <div class="slideshow-controls" hidden>
+          <button type="button" class="slideshow-toggle">
+            <span data-ta="இடைநிறுத்து">Pause</span>
+            <span data-ta="தொடங்கு" hidden>Play</span>
+          </button>
+          <button type="button" class="slideshow-next" data-ta="அடுத்த படம்">Next photo</button>
+        </div>
+      </div>
     </div>
   </section>
   <section class="wrap about section" id="about">

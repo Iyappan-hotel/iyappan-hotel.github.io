@@ -1,6 +1,6 @@
 # Iyappan Hotel website
 
-Open index.html in a browser. Keep style.css, language.js, and the six JPG files beside it. No build step or server is required.
+Open index.html in a browser. Keep the JS, CSS, and JPG files beside it. No build step or server is required.
 
 Select EN or தமிழ் in the header. The website remembers the choice when the browser allows local storage. It uses Google Fonts when available and falls back to system fonts. Google Maps directions require internet access.
 
@@ -9,3 +9,5 @@ The menu uses user-provided details. Generated food images are illustrative. The
 ## Public page views
 
 The footer uses the third-party Visitor Badge service on the published GitHub Pages URL. It counts page loads, including reloads. Local previews do not load the counter. The label stays hidden if the badge fails to load.
+
+The homepage rotates through idli, poori, and tea every five seconds. Pause and Next photo control the slideshow. Autoplay starts paused when reduced motion is enabled.

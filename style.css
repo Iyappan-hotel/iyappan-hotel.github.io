@@ -58,6 +58,21 @@ h3 { font-size: 1.5rem; line-height: 1.35; }
 .hero-figure { padding: .55rem; border: 1px solid #79816c; border-radius: 48% 48% .45rem .45rem / 36% 36% .45rem .45rem; overflow: hidden; }
 .hero-figure img { aspect-ratio: 1.18; height: auto; border-radius: 48% 48% .2rem .2rem / 36% 36% .2rem .2rem; }
 .hero-figure figcaption { color: #e6dfd0; text-align: right; padding: .35rem .45rem 0; font-size: .875rem; }
+.slideshow-controls { display: flex; justify-content: flex-end; gap: .5rem; padding: .4rem .45rem 0; }
+.slideshow-controls button {
+  border: 1px solid #79816c;
+  border-radius: .3rem;
+  padding: .4rem .7rem;
+  background: transparent;
+  color: var(--paper);
+  cursor: pointer;
+  font-size: .875rem;
+}
+.slideshow-controls button:hover { background: #344439; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-slide img { animation: photo-fade .45s ease-out; }
+}
+@keyframes photo-fade { from { opacity: .6; } to { opacity: 1; } }
 .section { padding-block: clamp(3.5rem, 8vw, 6rem); }
 .about p:last-child { max-width: 56ch; font-size: 1.15rem; }
 .menu { background: var(--cream); border-block: 1px solid var(--line); }
