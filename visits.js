@@ -1,8 +1,10 @@
-const publishedHost = "arulmr0.github.io";
-const publishedPages = ["/iyappan-hotel/", "/iyappan-hotel/index.html"];
+const publishedPages = new Map([
+  ["arulmr0.github.io", ["/iyappan-hotel/", "/iyappan-hotel/index.html"]],
+  ["iyappan-hotel.github.io", ["/", "/index.html"]]
+]);
 
-if (location.protocol === "https:" && location.hostname === publishedHost &&
-    publishedPages.includes(location.pathname)) {
+
+if (location.protocol === "https:" && publishedPages.get(location.hostname)?.includes(location.pathname)) {
   const counter = document.querySelector(".page-views");
   const badge = counter.querySelector("img");
   const url = new URL("https://laobi.icu/badge");
