@@ -1,0 +1,11 @@
+# Iyappan Hotel website
+
+Open index.html in a browser. Keep style.css, language.js, and the six JPG files beside it. No build step or server is required.
+
+Select EN or தமிழ் in the header. The website remembers the choice when the browser allows local storage. It uses Google Fonts when available and falls back to system fonts. Google Maps directions require internet access.
+
+The menu uses user-provided details. Generated food images are illustrative. The tea and Nehru Square landmark photos were supplied by the user. Update the contact placeholders, menu, and images with information supplied by the restaurant before using the website as an official business site.
+
+## Public page views
+
+The footer uses the third-party Visitor Badge service on the published GitHub Pages URL. It counts page loads, including reloads. Local previews do not load the counter. The label stays hidden if the badge fails to load.
