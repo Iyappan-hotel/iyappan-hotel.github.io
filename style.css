@@ -315,3 +315,7 @@ footer .wrap { flex-wrap: wrap; }
 @media (prefers-reduced-motion: reduce) { .day-marker { transition: none; } }
 
 .slot-items span { display: block; font-size: .85rem; font-weight: 400; color: #535549; }
+
+/* Menu category being served right now */
+.menu-links a.is-now { background: var(--forest); border-color: var(--forest); color: var(--paper); }
+.menu-grid article.is-now { border-color: var(--bronze); box-shadow: 0 0 0 3px var(--gold); }
