@@ -98,7 +98,7 @@ h3 { font-size: 1.5rem; line-height: 1.35; }
 .menu-grid, .gallery-grid { display: grid; gap: 1.1rem; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .menu-grid article { scroll-margin-block-start: 1.25rem; padding: clamp(1rem, 2vw, 1.5rem); background: var(--paper); border: 1px solid var(--gold); border-radius: .65rem; }
 .contact dl div { border-top: 1px solid var(--line); }
-.menu-grid dt { margin-top: 1rem; }
+
 .menu-items { list-style: none; padding: 0; margin: 0; }
 .menu-items li { margin-top: 1rem; font-weight: 700; }
 .menu-items span { display: block; color: #535549; font-weight: 400; }
@@ -164,7 +164,7 @@ footer .wrap { flex-wrap: wrap; }
 .menu-links a:hover { background: var(--forest); color: var(--paper); }
 .menu-grid article:target { outline: 2px solid var(--bronze); outline-offset: 2px; }
 .menu-grid h3 { padding-bottom: .7rem; border-bottom: 1px solid var(--line); color: var(--bronze); }
-.menu-grid li + li, .menu-grid dt:not(:first-child) { border-top: 1px solid var(--line); padding-top: .5rem; }
+.menu-grid li + li { border-top: 1px solid var(--line); padding-top: .5rem; }
 .gallery-grid figcaption { border-top: 1px solid var(--line); }
 .gallery-grid figure { border-radius: .65rem; overflow: hidden; background: var(--paper); }
 .slideshow-controls button { min-height: 2.75rem; }
