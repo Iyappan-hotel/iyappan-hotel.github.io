@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Noto+Sans+Tamil:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" sizes="64x64" href="ayyappa-tab.png">
-<link rel="stylesheet" href="style.css?v=tamil-title">
+<link rel="stylesheet" href="style.css?v=visit-menu">
 <script src="language.js?v=tamil-name" defer></script>
 <script src="slideshow.js" defer></script>
 <script src="visits.js" defer></script>
@@ -23,7 +23,7 @@
       <button type="button" lang="en" data-language="en" aria-pressed="true">EN</button>
       <button type="button" lang="ta" data-language="ta" aria-pressed="false">தமிழ்</button>
     </div>
-    <nav aria-label="Main navigation" data-ta-label="முதன்மை வழிசெலுத்தல்">
+    <nav class="site-nav" aria-label="Main navigation" data-ta-label="முதன்மை வழிசெலுத்தல்">
       <a href="#about" data-ta="அறிமுகம்">About</a>
       <a href="#menu" data-ta="உணவுப் பட்டியல்">Menu</a>
       <a href="#gallery" data-ta="படங்கள்">Gallery</a>
@@ -39,9 +39,10 @@
         <h1 lang="ta">ஐயப்பன் உணவகம்</h1>
         <p class="alternate" lang="en">Iyappan Hotel</p>
         <p class="intro" data-ta="நெய்வேலியில் உள்ள ஐயப்பன் உணவகத்தில் வாடிக்கையாளர்கள் விரும்பும் பானம் தேநீர்.">Tea is a customer favourite at Iyappan Hotel in Neyveli.</p>
+        <p class="hero-hours"><span data-ta="திறந்திருக்கும் நேரம்">Opening hours</span><strong data-ta="காலை 5:30 முதல் இரவு 8:00 வரை">5:30 AM to 8:00 PM</strong></p>
         <div class="actions">
-          <a class="button primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=11.6194185%2C79.5236339" data-ta="வழி காண்க">Get directions</a>
-          <a class="button outline" href="#menu" data-ta="உணவுப் பட்டியல்">Explore menu</a>
+          <a class="button primary" href="#menu" data-ta="உணவுப் பட்டியல்">Explore menu</a>
+          <a class="button outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=11.6194185%2C79.5236339" data-ta="வழி காண்க">Get directions</a>
         </div>
       </div>
       <div class="hero-figure" aria-label="Food slideshow" data-ta-label="உணவுப் படத் தொகுப்பு" role="group">
@@ -80,8 +81,14 @@
       <p class="eyebrow" data-ta="உணவுப் பட்டியல்">MENU</p>
       <h2 data-ta="தென்னிந்திய உணவு வகைகள்">South Indian favourites</h2>
       <p class="note" data-ta="இன்றைய உணவு வகைகளையும் விலைகளையும் உணவகத்தில் கேட்டுத் தெரிந்துகொள்ளுங்கள்.">Ask at the restaurant for current availability and prices.</p>
+      <nav class="menu-links" aria-label="Menu categories" data-ta-label="உணவுப் பட்டியல் பிரிவுகள்">
+        <a href="#snacks" data-ta="நொறுக்குத் தீனி">Snacks</a>
+        <a href="#tiffin" data-ta="சிற்றுண்டி">Tiffin</a>
+        <a href="#lunch" data-ta="மதிய உணவு">Lunch</a>
+        <a href="#drinks" data-ta="பானங்கள்">Drinks</a>
+      </nav>
       <div class="menu-grid">
-        <article>
+        <article id="snacks">
           <h3 data-ta="நொறுக்குத் தீனி">Snacks</h3>
           <dl>
             <dt data-ta="பக்கோடா">Pakkoda</dt><dd data-ta="மொறுமொறுப்பான வெங்காயப் பக்கோடா">Onion Crispy Pakkoda</dd>
@@ -90,7 +97,7 @@
             <dt data-ta="சமோசா">Samosa</dt><dd data-ta="மொறுமொறுப்பான முக்கோணச் சிற்றுண்டி">Crisp triangular pastry.</dd>
           </dl>
         </article>
-        <article>
+        <article id="tiffin">
           <h3 data-ta="சிற்றுண்டி">Tiffin</h3>
           <ul class="menu-items">
             <li data-ta="இட்லி">Idli</li>
@@ -101,7 +108,7 @@
             </li>
           </ul>
         </article>
-        <article>
+        <article id="lunch">
           <h3 data-ta="மதிய உணவு">Lunch</h3>
           <ul class="menu-items">
             <li data-ta="தக்காளி சாதம்">Tomato Rice</li>
@@ -112,7 +119,7 @@
             </li>
           </ul>
         </article>
-        <article>
+        <article id="drinks">
           <h3 data-ta="பானங்கள்">Drinks</h3>
           <ul class="menu-items">
             <li><strong data-ta="தேநீர்">Tea</strong><span data-ta="வாடிக்கையாளர்கள் விரும்பும் பானம்.">A customer favourite.</span></li>
@@ -128,7 +135,7 @@
   <section class="wrap section" id="gallery">
     <p class="eyebrow" data-ta="படத்தொகுப்பு">GALLERY</p>
     <h2 data-ta="உணவும் பானமும்">Food &amp; drink</h2>
-    <p class="note" data-ta="தேநீர் படம் பயனர் வழங்கியது. இட்லி, சாப்பாடு, காபி படங்கள் விளக்கத்திற்காக உருவாக்கப்பட்டவை.">The tea photo was supplied by the user. The idli, meal and coffee images are generated illustrations.</p>
+    <p class="note" data-ta="இட்லி, சாப்பாடு, காபி படங்கள் விளக்கத்திற்காக உருவாக்கப்பட்டவை.">The idli, meal and coffee images are illustrative.</p>
     <div class="gallery-grid">
       <figure><img src="tea.jpg" width="500" height="500" loading="lazy" alt="Two glasses of tea" data-ta-alt="இரண்டு கண்ணாடிக் கோப்பைகளில் தேநீர்"><figcaption data-ta="தேநீர்">Tea</figcaption></figure>
       <figure><img src="idli-square.jpg" width="1024" height="1024" loading="lazy" alt="Steamed idlis with sambar and chutney" data-ta-alt="சாம்பார், சட்னியுடன் இட்லி"><figcaption data-ta="இட்லி">Idli</figcaption></figure>
