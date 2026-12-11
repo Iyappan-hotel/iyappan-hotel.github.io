@@ -175,3 +175,29 @@ footer .wrap { flex-wrap: wrap; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .menu-grid article, .gallery-grid figure { transition: box-shadow .2s ease; }
 }
+
+.kolam-divider {
+  display: grid;
+  grid-template-columns: minmax(0, 5rem) 1.4rem minmax(0, 5rem);
+  justify-content: center;
+  align-items: center;
+  gap: .8rem;
+  color: #b88943;
+  margin: 0 0 clamp(1.4rem, 3vw, 2.4rem);
+}
+.kolam-divider::before, .kolam-divider::after {
+  content: "";
+  height: 1px;
+  background: linear-gradient(90deg, transparent, currentColor);
+}
+.kolam-divider::after { transform: scaleX(-1); }
+.kolam-motif {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  aspect-ratio: 1;
+  transform: rotate(45deg);
+}
+.kolam-motif span { border: 1px solid currentColor; border-radius: 75% 75% 0 75%; }
+.kolam-motif span:nth-child(2) { transform: rotate(90deg); }
+.kolam-motif span:nth-child(3) { transform: rotate(-90deg); }
+.kolam-motif span:nth-child(4) { transform: rotate(180deg); }
