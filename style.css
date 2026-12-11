@@ -22,7 +22,7 @@ figure, dl, dd { margin: 0; }
 .wrap { width: min(100% - 3rem, 73rem); margin-inline: auto; }
 .skip { position: absolute; z-index: 2; top: .5rem; left: .5rem; padding: .75rem; color: var(--ink); background: white; transform: translateY(-150%); }
 .skip:focus { transform: none; }
-.bar { background: var(--paper); }
+.bar { background: var(--paper); border-bottom: 1px solid var(--line); }
 .bar-inner, .site-nav, .brand, .languages, .actions, footer .wrap { display: flex; align-items: center; }
 .bar-inner { min-height: 7.5rem; justify-content: space-between; gap: 1rem; }
 .brand { gap: .7rem; font: 650 1.35rem/1.3 var(--display); text-decoration: none; }
@@ -35,9 +35,9 @@ figure, dl, dd { margin: 0; }
 .languages button { border: 0; border-radius: .25rem; padding: .5rem .6rem; background: none; color: var(--ink); cursor: pointer; font: 700 .875rem/1.6 var(--body); }
 .languages [aria-pressed="true"] { background: var(--forest); color: white; }
 .hero, .visit { position: relative; background: var(--forest); color: var(--paper); }
-.hero { background-image: radial-gradient(ellipse at 18% 25%, #344033, transparent 60%); }
+.hero { background-image: radial-gradient(ellipse at 15% 25%, #394735, transparent 65%), linear-gradient(115deg, #23352a, var(--forest)); }
 .hero-grid, .visit-grid, .about { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(2rem, 6vw, 5rem); align-items: center; }
-.hero-grid { padding-block: clamp(2rem, 5vw, 4.5rem); }
+.hero-grid { padding-block: clamp(2rem, 4.5vw, 4rem); }
 .eyebrow { margin: 0 0 .75rem; font-weight: 700; font-size: .875rem; letter-spacing: .13em; color: var(--rust); }
 :lang(ta) .eyebrow { letter-spacing: normal; }
 .hero .eyebrow, .visit .eyebrow { color: var(--gold); }
@@ -54,10 +54,10 @@ h3 { font-size: 1.5rem; line-height: 1.35; }
 .primary:hover { background: #ffd291; }
 .outline { border-color: #8c9485; }
 .outline:hover { background: #344439; }
-.hero-figure { padding: .55rem; border: 1px solid #79816c; border-radius: .45rem; overflow: hidden; }
-.hero-figure img { aspect-ratio: 1.18; height: auto; object-fit: contain; }
-.hero-figure figcaption { color: #e6dfd0; text-align: right; padding: .35rem .45rem 0; font-size: .875rem; }
-.slideshow-controls { display: flex; justify-content: flex-end; gap: .5rem; padding: .4rem .45rem 0; }
+.hero-figure { padding: .65rem; border: 1px solid #73816d; border-radius: 1rem; background: #111c15; box-shadow: 0 12px 40px rgb(8 17 11 / 30%); overflow: hidden; }
+.hero-figure img { aspect-ratio: 4 / 3; height: auto; object-fit: contain; border-radius: .55rem; }
+.hero-figure figcaption { color: #e6dfd0; padding: .5rem .5rem 0; font-size: .875rem; }
+.slideshow-controls { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: .5rem; padding: .45rem .5rem .15rem; }
 .slideshow-controls button {
   border: 1px solid #79816c;
   border-radius: .3rem;
@@ -127,7 +127,7 @@ footer .wrap { justify-content: space-between; gap: 1rem; padding-block: 1.25rem
 .page-views img { width: auto; height: 1.375rem; }
 footer .wrap { flex-wrap: wrap; }
 
-.hero-hours { display: flex; flex-wrap: wrap; gap: .15rem .7rem; margin: 1.25rem 0 0; color: #ece4d5; }
+.hero-hours { display: flex; flex-wrap: wrap; gap: .15rem .7rem; width: fit-content; margin: 1.25rem 0 0; padding: .5rem .8rem; border-inline-start: 2px solid var(--gold); background: rgb(8 17 11 / 27%); color: #ece4d5; }
 .hero-hours strong { color: var(--gold); }
 .menu-links { display: flex; flex-wrap: wrap; gap: .55rem; margin-block-end: 1.25rem; }
 .menu-links a {
@@ -144,6 +144,8 @@ footer .wrap { flex-wrap: wrap; }
 .menu-links a:hover { background: var(--forest); color: var(--paper); }
 .menu-grid article:target { outline: 2px solid var(--rust); outline-offset: 2px; }
 .menu-grid h3 { padding-bottom: .7rem; border-bottom: 1px solid var(--line); color: var(--rust); }
+.menu-grid li + li, .menu-grid dt:not(:first-child) { border-top: 1px solid var(--line); padding-top: .5rem; }
+.gallery-grid figcaption { border-top: 1px solid var(--line); }
 .gallery-grid figure { border-radius: .65rem; overflow: hidden; background: var(--paper); }
 .slideshow-controls button { min-height: 2.75rem; }
 @media (max-width: 36rem) {
