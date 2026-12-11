@@ -313,3 +313,5 @@ footer .wrap { flex-wrap: wrap; }
   .day-ticks span:nth-child(2), .day-ticks span:nth-child(4) { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .day-marker { transition: none; } }
+
+.slot-items span { display: block; font-size: .85rem; font-weight: 400; color: #535549; }
