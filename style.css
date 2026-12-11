@@ -24,9 +24,9 @@ figure, dl, dd { margin: 0; }
 .skip:focus { transform: none; }
 .bar { background: var(--paper); }
 .bar-inner, nav, .brand, .languages, .actions, footer .wrap { display: flex; align-items: center; }
-.bar-inner { min-height: 5rem; justify-content: space-between; gap: 1rem; }
+.bar-inner { min-height: 7.5rem; justify-content: space-between; gap: 1rem; }
 .brand { gap: .7rem; font: 650 1.35rem/1.3 var(--display); text-decoration: none; }
-.brand-logo { flex: none; width: 3.5rem; height: 3.5rem; object-fit: contain; }
+.brand-logo { flex: none; width: clamp(5.5rem, 10vw, 7rem); aspect-ratio: 1; height: auto; object-fit: contain; }
 nav { gap: clamp(.8rem, 3vw, 2.25rem); }
 nav a, footer a { text-underline-offset: .3em; }
 nav a { font-weight: 600; text-decoration: none; padding: .55rem 0; }
