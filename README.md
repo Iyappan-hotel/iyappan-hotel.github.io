@@ -1,6 +1,6 @@
 # Iyappan Hotel website
 
-Open index.html in a browser. Keep the JS, CSS, and JPG files beside it. No build step or server is required.
+Open index.html in a browser. Keep the JS, CSS, JPG, and header logo PNG files beside it. No build step or server is required.
 
 Select EN or தமிழ் in the header. The website remembers the choice when the browser allows local storage. It uses Google Fonts when available and falls back to system fonts. Google Maps directions require internet access.
 
