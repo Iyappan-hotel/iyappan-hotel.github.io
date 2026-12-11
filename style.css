@@ -48,7 +48,6 @@ h2 { font-size: clamp(2.15rem, 5vw, 4rem); line-height: 1.11; letter-spacing: -.
 html[lang="ta"] h2 { font-size: clamp(1.75rem, 3.5vw, 3rem); line-height: 1.3; }
 h3 { font-size: 1.5rem; line-height: 1.35; }
 .alternate { font: 600 clamp(1.3rem, 2.3vw, 1.8rem)/1.35 "Fraunces", Georgia, serif; color: var(--gold); margin: 1.25rem 0 0; }
-.intro { max-width: 33ch; color: #f3e7cf; font-size: 1.125rem; }
 .actions { gap: .75rem; flex-wrap: wrap; margin-top: 1.75rem; }
 .button { display: inline-block; border: 1px solid transparent; border-radius: .3rem; padding: .7rem 1rem; font-weight: 700; text-decoration: none; }
 .primary { color: #20180d; background: var(--gold); background-image: linear-gradient(125deg, #f2d396, var(--gold)); }
@@ -161,7 +160,6 @@ footer .wrap { flex-wrap: wrap; }
   .hero .eyebrow { margin-bottom: .35rem; }
   .hero h1 { font-size: clamp(1.85rem, 7.5vw, 2.65rem); }
   .alternate { margin-top: .35rem; }
-  .intro { margin-block: .55rem; font-size: 1rem; }
   .hero-hours { margin-top: .75rem; padding: .35rem .65rem; }
   .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-top: .75rem; }
   .hero .button { display: inline-flex; align-items: center; min-height: 2.75rem; justify-content: center; padding: .45rem .4rem; text-align: center; line-height: 1.35; overflow-wrap: anywhere; }
@@ -201,3 +199,28 @@ footer .wrap { flex-wrap: wrap; }
 .kolam-motif span:nth-child(2) { transform: rotate(90deg); }
 .kolam-motif span:nth-child(3) { transform: rotate(-90deg); }
 .kolam-motif span:nth-child(4) { transform: rotate(180deg); }
+
+.tea-feature { padding-bottom: 0; }
+.tea-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .65fr);
+  align-items: center;
+  border: 1px solid var(--gold);
+  border-radius: 1rem;
+  background: var(--cream);
+  overflow: hidden;
+}
+.tea-copy { padding: clamp(1.25rem, 5vw, 3.75rem); }
+.tea-copy h2 span {
+  display: block;
+  margin-top: .25rem;
+  color: var(--bronze);
+  font: 600 clamp(1.25rem, 2.3vw, 1.8rem)/1.35 "Fraunces", Georgia, serif;
+}
+.tea-copy p { margin: .65rem 0 0; }
+.tea-copy p[lang="ta"] { font-family: "Noto Sans Tamil", "Latha", sans-serif; }
+.tea-copy p[lang="en"] { font-family: "DM Sans", sans-serif; }
+.tea-card img { width: calc(100% - 1.5rem); margin: .75rem; aspect-ratio: 1; height: auto; object-fit: contain; }
+@media (max-width: 36rem) {
+  .tea-card { grid-template-columns: minmax(0, 1fr); }
+}
