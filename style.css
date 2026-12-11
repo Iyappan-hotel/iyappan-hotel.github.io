@@ -166,3 +166,12 @@ footer .wrap { flex-wrap: wrap; }
   .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-top: .75rem; }
   .hero .button { display: inline-flex; align-items: center; min-height: 2.75rem; justify-content: center; padding: .45rem .4rem; text-align: center; line-height: 1.35; overflow-wrap: anywhere; }
 }
+
+@media (hover: hover) {
+  .menu-grid article:hover, .gallery-grid figure:hover {
+    box-shadow: 0 0 15px 2px rgb(229 189 119 / 38%);
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .menu-grid article, .gallery-grid figure { transition: box-shadow .2s ease; }
+}
