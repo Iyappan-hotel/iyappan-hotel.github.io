@@ -11,7 +11,7 @@ const title = document.title;
 function setLanguage(language) {
   const tamil = language === "ta";
   document.documentElement.lang = language;
-  document.title = tamil ? "ஐயப்பன் ஹோட்டல் · நெய்வேலி" : title;
+  document.title = tamil ? "ஐயப்பன் உணவகம் · நெய்வேலி" : title;
 
   for (const { element, english, label, alt } of translations) {
     if (element.dataset.ta) {
