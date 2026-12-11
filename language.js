@@ -36,6 +36,6 @@ for (const button of buttons) {
 
 let savedLanguage;
 try { savedLanguage = localStorage.getItem("iyappan-language"); } catch {}
-if (savedLanguage === "ta") setLanguage("ta");
+setLanguage(savedLanguage === "en" ? "en" : "ta");
 document.querySelector(".languages").hidden = false;
 
