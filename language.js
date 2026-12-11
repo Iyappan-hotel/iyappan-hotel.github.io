@@ -7,7 +7,6 @@ const translations = [...document.querySelectorAll("[data-ta], [data-ta-label], 
     alt: element.getAttribute("alt")
   }));
 const title = document.title;
-const alternate = document.querySelector(".alternate");
 
 function setLanguage(language) {
   const tamil = language === "ta";
@@ -22,8 +21,6 @@ function setLanguage(language) {
     if (alt) element.setAttribute("alt", tamil ? element.dataset.taAlt : alt);
   }
 
-  alternate.lang = tamil ? "en" : "ta";
-  alternate.textContent = tamil ? "Iyappan Hotel" : "ஐயப்பன் ஹோட்டல்";
   for (const button of buttons) {
     button.setAttribute("aria-pressed", String(button.dataset.language === language));
   }
