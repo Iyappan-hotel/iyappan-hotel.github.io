@@ -11,3 +11,5 @@ The menu uses user-provided details. Generated food images are illustrative. The
 The footer uses the third-party Visitor Badge service on the published GitHub Pages URL. It counts page loads, including reloads. Local previews do not load the counter. The label stays hidden if the badge fails to load.
 
 The homepage rotates through idli, appam, poori, and tea every five seconds. Pause and Next photo control the slideshow. Autoplay starts paused when reduced motion is enabled.
+
+Noto Sans Tamil is bundled as Tamil and Latin WOFF2 subsets under the included SIL Open Font License (noto-sans-tamil-OFL.txt).
