@@ -10,9 +10,10 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" sizes="64x64" href="ayyappa-tab.png">
 <link rel="preload" href="noto-sans-tamil.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=banana-turmeric">
+<link rel="stylesheet" href="style.css?v=opening-status">
 <script src="language.js?v=tamil-default" defer></script>
 <script src="slideshow.js" defer></script>
+<script src="opening-status.js" defer></script>
 <script src="visits.js" defer></script>
 </head>
 <body>
@@ -162,6 +163,13 @@
         <p class="eyebrow" data-ta="இருப்பிடம்">LOCATION</p>
         <h2 data-ta="ஐயப்பன் உணவகத்திற்கு வழி">Visit Iyappan Hotel</h2>
         <p data-ta="நெய்வேலி, தமிழ்நாடு, இந்தியா">Neyveli, Tamil Nadu, India</p>
+        <div class="visit-hours">
+          <p class="opening-status" role="status" hidden>
+            <span data-status="open" data-ta="இப்போது திறந்துள்ளது" hidden>Open now</span>
+            <span data-status="closed" data-ta="இப்போது மூடப்பட்டுள்ளது" hidden>Closed now</span>
+          </p>
+          <p><span data-ta="திறந்திருக்கும் நேரம்">Opening hours</span><strong data-ta="காலை 5:30 முதல் இரவு 8:00 வரை">5:30 AM to 8:00 PM</strong></p>
+        </div>
         <a class="button primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=11.6194185%2C79.5236339" data-ta="கூகுள் மேப்ஸில் வழி காண்க">Get directions in Google Maps</a>
       </div>
       <figure class="landmark">
@@ -173,7 +181,6 @@
         <dl>
           <div><dt data-ta="தொலைபேசி">Phone</dt><dd data-ta="இன்னும் சேர்க்கப்படவில்லை">To be added</dd></div>
           <div><dt data-ta="மின்னஞ்சல்">Email</dt><dd data-ta="இன்னும் சேர்க்கப்படவில்லை">To be added</dd></div>
-          <div><dt data-ta="திறந்திருக்கும் நேரம்">Opening hours</dt><dd data-ta="காலை 5:30 முதல் இரவு 8:00 வரை">5:30 AM to 8:00 PM</dd></div>
         </dl>
       </div>
     </div>

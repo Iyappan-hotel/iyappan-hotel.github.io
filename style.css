@@ -243,3 +243,27 @@ footer .wrap { flex-wrap: wrap; }
 @media (max-width: 36rem) {
   .tea-card { grid-template-columns: minmax(0, 1fr); }
 }
+
+.visit-hours { display: grid; justify-items: start; gap: .45rem; margin-block: 1rem; }
+.visit-hours p { margin: 0; }
+.visit-hours strong { display: block; color: var(--gold); }
+.opening-status {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .2rem .65rem;
+  border: 1px solid #ad9971;
+  border-radius: 1rem;
+  color: var(--paper);
+  font-size: .875rem;
+  font-weight: 700;
+}
+.opening-status::before {
+  content: "";
+  width: .5rem;
+  height: .5rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+}
+.opening-status[data-state="open"] { color: var(--gold); border-color: currentColor; }
+.opening-status[data-state="open"]::before { background: currentColor; }
