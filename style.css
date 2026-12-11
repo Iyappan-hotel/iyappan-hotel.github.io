@@ -149,7 +149,18 @@ footer .wrap { flex-wrap: wrap; }
 .gallery-grid figure { border-radius: .65rem; overflow: hidden; background: var(--paper); }
 .slideshow-controls button { min-height: 2.75rem; }
 @media (max-width: 36rem) {
-  .site-nav a { min-height: 2.75rem; display: inline-flex; align-items: center; }
-  .hero-grid { gap: 1.5rem; }
-  .actions { margin-top: 1.25rem; }
+  .site-nav { flex-wrap: nowrap; gap: .25rem; font-size: .75rem; }
+  .site-nav a { min-height: 2.75rem; display: inline-flex; align-items: center; line-height: 1.25; overflow-wrap: anywhere; }
+  .bar-inner { min-height: 0; padding-block: .35rem 0; }
+  .brand-logo { width: 4.5rem; }
+  .bar-inner .brand { flex: 1; min-width: 0; font-size: 1rem; }
+  .bar-inner .brand span { overflow-wrap: anywhere; }
+  .hero-grid { gap: 1.2rem; padding-block-start: 1.25rem; }
+  .hero .eyebrow { margin-bottom: .35rem; }
+  .hero h1 { font-size: clamp(1.85rem, 7.5vw, 2.65rem); }
+  .alternate { margin-top: .35rem; }
+  .intro { margin-block: .55rem; font-size: 1rem; }
+  .hero-hours { margin-top: .75rem; padding: .35rem .65rem; }
+  .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-top: .75rem; }
+  .hero .button { display: inline-flex; align-items: center; min-height: 2.75rem; justify-content: center; padding: .45rem .4rem; text-align: center; line-height: 1.35; overflow-wrap: anywhere; }
 }
